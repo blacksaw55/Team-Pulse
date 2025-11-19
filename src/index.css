@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* custom */
+.progress-track { @apply bg-gray-200 dark:bg-gray-700 rounded-full h-3; }
+.progress-fill { @apply h-3 rounded-full; transition: width 300ms ease; }
